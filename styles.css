@@ -100,6 +100,10 @@ nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offse
 .solution-logo { display: block; width: 158px; height: 55px; object-fit: contain; }
 .solution-logo-light { padding: 7px 11px; border-radius: 5px; background: #f6f6f6; }
 .solution-logo-glass { width: 168px; padding: 8px 11px; border: 1px solid #d2b7ff49; border-radius: 8px; background: linear-gradient(125deg, #ffffff1f, #a65bf016); box-shadow: inset 0 1px 0 #ffffff23; backdrop-filter: blur(10px); }
+.studio-lockup { display: flex; align-items: center; gap: clamp(12px, 2vw, 21px); }
+.studio-mark { flex: none; width: clamp(76px, 9vw, 106px); aspect-ratio: 1; overflow: hidden; border: 1px solid #b7a2df60; border-radius: 10px; background: #120e1c; }
+.studio-mark img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.35); }
+.studio-copy { display: grid; gap: 8px; }
 .solution-preview { width: 100%; margin-block: 6px 0; overflow: hidden; border: 1px solid #b7a2df60; border-radius: 9px; background: #171024; }
 .solution-preview img { display: block; width: 100%; height: clamp(175px, 23vw, 285px); }
 .solution-preview-brand img { object-fit: cover; object-position: center 20%; }
