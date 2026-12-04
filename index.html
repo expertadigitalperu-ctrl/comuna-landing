@@ -3,112 +3,148 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conoce el taller propuesto de marketing de Comuna Innovation Lab y cómo llevar tu primera campaña de la idea a la práctica.">
-  <title>Comuna Innovation Lab — Tu próximo proyecto empieza aquí</title>
+  <meta name="description" content="Comuna Innovation Lab conecta a emprendedores, profesionales y equipos para aprender, compartir oportunidades y desarrollar proyectos.">
+  <meta name="theme-color" content="#100d20">
+  <title>Comuna Innovation Lab — Comunidad, formación e innovación</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css">
-  <script src="motion.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261204-comunidad">
+  <script src="motion.js?v=20261204-comunidad" defer></script>
 </head>
 <body id="inicio">
   <a class="skip" href="#contenido">Ir al contenido</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="#inicio" aria-label="Comuna Innovation Lab, inicio">
-        <span class="brand-mark" aria-hidden="true"></span><span>comuna<small>INNOVATION LAB</small></span>
-      </a>
-      <a class="button button-small" href="#actividades">Conoce el taller <span aria-hidden="true">↓</span></a>
-    </div>
-  </header>
-
   <main id="contenido">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="hero-kicker"><span aria-hidden="true"></span> Talleres y comunidad para emprendedores</p>
-        <h1 id="hero-title">Tu próximo proyecto <span>empieza en Comuna.</span></h1>
-        <p>Aprende en talleres prácticos y conoce a personas con quienes llevar tus ideas a la práctica.</p>
-        <a class="button" href="#actividades">Conoce el taller <span aria-hidden="true">↓</span></a>
+    <section class="hero" aria-label="Comuna Innovation Lab">
+      <div class="shell hero-inner">
+        <h1 class="hero-logo" aria-label="Comuna Innovation Lab">
+          <span class="logo-line"><span class="brand-mark" aria-hidden="true"></span><span>comuna</span></span>
+          <span class="logo-subtitle">Innovation Lab</span>
+        </h1>
+        <div class="topic-band">
+          <div class="topic-window">
+            <div class="topic-track" id="temas">
+              <ul class="topic-list" aria-label="Temas de Comuna">
+                <li>Emprendimiento</li><li>Negocios</li><li>Marketing</li><li>Tecnología</li>
+                <li>Innovación</li><li>Creatividad</li><li>Networking</li><li>Educación</li>
+              </ul>
+            </div>
+          </div>
+          <button class="topic-toggle" type="button" aria-controls="temas" aria-label="Pausar el movimiento de los temas" hidden><span aria-hidden="true">Ⅱ</span></button>
+        </div>
+        <a class="hero-link" href="#que-es">Conoce Comuna <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-visual">
-        <figure class="hero-image">
-          <img src="assets/taller-comuna.webp" width="920" height="1150" alt="Cuatro personas conversan y comparten ideas alrededor de una mesa de trabajo" fetchpriority="high">
+    </section>
+
+    <section class="shell section-pad" id="que-es" aria-labelledby="about-title">
+      <div class="about-layout" data-reveal>
+        <div class="about-copy">
+          <h2 id="about-title">¿Qué es Comuna Innovation Lab?</h2>
+          <p>Un espacio para que emprendedores, profesionales, empresarios y creativos aprendan, compartan experiencias y encuentren con quién desarrollar sus proyectos.</p>
+          <p>Reunimos formación, encuentros de networking e iniciativas de innovación para llevar ideas a la práctica.</p>
+        </div>
+        <figure class="about-photo">
+          <img src="assets/taller-comuna.webp" width="920" height="1150" alt="Un grupo comparte ideas alrededor de una mesa de trabajo" loading="lazy" decoding="async">
         </figure>
       </div>
-    </section>
-
-    <section class="activities" id="actividades" aria-labelledby="activities-title">
-      <div class="shell section-pad">
-        <article class="poster" data-reveal>
-          <div class="poster-copy">
-            <p class="poster-type">Taller propuesto</p>
-            <h2 id="activities-title">Marketing para<br> tu proyecto.</h2>
-            <p>Define a quién quieres llegar y esboza una primera campaña para tu negocio.</p>
-            <p class="poster-status">Fecha por confirmar</p>
-          </div>
-          <div class="poster-takeaways">
-            <h3>Qué trabajarías</h3>
-            <ul>
-              <li>El perfil de tu cliente.</li>
-              <li>El mensaje principal de tu campaña.</li>
-              <li>Una primera pieza o acción para ponerla en marcha.</li>
-            </ul>
-          </div>
-        </article>
+      <div class="expertise" id="actividades" data-reveal>
+        <h3>Lo que dominamos</h3>
+        <dl class="expertise-list">
+          <div><dt>Emprendimiento y negocios</dt><dd>Modelos de negocio y desarrollo de proyectos.</dd></div>
+          <div><dt>Marketing y comunicación</dt><dd>Marca, ventas, publicidad y posicionamiento.</dd></div>
+          <div><dt>Tecnología e innovación</dt><dd>IA, automatización y transformación digital.</dd></div>
+          <div><dt>Creatividad y contenido</dt><dd>Fotografía, video y producción audiovisual.</dd></div>
+          <div><dt>Desarrollo profesional</dt><dd>Liderazgo, formación y networking.</dd></div>
+        </dl>
       </div>
     </section>
 
-    <section class="shell section-pad" id="comunidad" aria-labelledby="community-title">
-      <div class="project-note" data-reveal>
-        <h2 id="community-title">Del taller al proyecto.</h2>
-        <ol class="project-steps">
-          <li><strong>Aprende</strong><p>Trabaja una idea de marketing en un taller práctico.</p></li>
-          <li><strong>Conecta</strong><p>Comparte tu propuesta y escucha otras perspectivas.</p></li>
-          <li><strong>Aplica</strong><p>Llévate un primer borrador para probar con tu audiencia.</p></li>
-        </ol>
+    <section class="benefits section-pad" id="beneficios" aria-labelledby="benefits-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <h2 id="benefits-title">Beneficios para miembros.</h2>
+          <p>Más espacios para aprender, hacer visible tu trabajo y encontrar oportunidades con otros miembros de Comuna.</p>
+        </div>
+        <dl class="benefit-grid" data-reveal>
+          <div><dt>Descuentos exclusivos</dt><dd>Precios especiales en talleres y eventos.</dd></div>
+          <div><dt>Comunidad privada</dt><dd>Un grupo de networking para miembros.</dd></div>
+          <div><dt>Directorio de miembros</dt><dd>Visibilidad para profesionales y empresas de la comunidad.</dd></div>
+          <div><dt>Eventos exclusivos</dt><dd>Encuentros y actividades para miembros.</dd></div>
+          <div><dt>Mentorías</dt><dd>Sesiones de orientación con especialistas.</dd></div>
+          <div><dt>Bolsa de oportunidades</dt><dd>Un espacio para compartir proyectos, servicios y colaboraciones.</dd></div>
+          <div><dt>Recursos digitales</dt><dd>Plantillas, guías y herramientas para tu día a día.</dd></div>
+          <div><dt>Beneficios empresariales</dt><dd>Tarifas preferenciales en las soluciones de Comuna.</dd></div>
+        </dl>
       </div>
     </section>
 
-    <section class="solutions" id="soluciones" aria-labelledby="solutions-title">
-      <div class="shell section-pad">
-        <div class="section-heading">
-          <h2 id="solutions-title">Apoyo para tu proyecto.</h2>
+    <section class="solutions section-pad" id="soluciones" aria-labelledby="solutions-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <h2 id="solutions-title">Soluciones para llevar tu proyecto más lejos.</h2>
+          <p>Conoce las marcas y la consultoría que forman parte de Comuna.</p>
         </div>
         <div class="solutions-grid">
-          <article data-reveal>
+          <article class="solution-card solution-showcase" data-reveal>
             <h3><img class="solution-logo solution-logo-light" src="assets/llamativa-logo.webp" alt="Llamativa, agencia de marketing" loading="lazy"></h3>
-            <p>Estrategia, branding y contenido.</p>
-            <a class="solution-link" href="https://llamativa-portafolio.pages.dev/#portafolio">Ver portafolio <span aria-hidden="true">↗</span></a>
+            <p>Estrategia, branding y contenido para destacar tu marca.</p>
+            <figure class="work-preview work-brand">
+              <img src="assets/llamativa-toque-marino.webp" width="800" height="1000" alt="Identidad visual de Toque Marino" loading="lazy" decoding="async">
+              <figcaption>Branding · Toque Marino</figcaption>
+            </figure>
+            <a class="solution-link" href="https://llamativa-portafolio.pages.dev/#portafolio">Ver portafolio de Llamativa <span aria-hidden="true">↗</span></a>
           </article>
-          <article data-reveal>
+          <article class="solution-card solution-showcase" data-reveal>
             <h3><img class="solution-logo solution-logo-glass" src="assets/experta-logo.webp" alt="Experta" loading="lazy"></h3>
-            <p>IA, automatización y software a medida.</p>
+            <p>IA, automatización y software a medida para tu empresa.</p>
+            <figure class="work-preview work-demo">
+              <img src="assets/experta-inventario.webp" width="960" height="600" alt="Orden de compra en la demo de reposición automática de inventario" loading="lazy" decoding="async">
+              <figcaption>Demo · Reposición automática de inventario</figcaption>
+            </figure>
             <a class="solution-link" href="https://expertadigitalperu-ctrl.github.io/experta/#servicios">Ver demos de EXPERTA <span aria-hidden="true">↗</span></a>
           </article>
-          <article data-reveal>
+          <article class="solution-card solution-service" data-reveal>
             <h3 class="studio-lockup">
-              <span class="studio-mark">
-                <img src="assets/estudio-audiovisual-logo.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async">
-              </span>
+              <span class="studio-mark"><img src="assets/estudio-audiovisual-logo.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></span>
               <span>Estudio audiovisual</span>
             </h3>
-            <p>Fotografía y producción de video.</p>
+            <p>Fotografía, video y producción de contenido.</p>
             <a class="solution-link" href="https://wa.me/51989792886?text=Hola%2C%20vengo%20de%20Comuna%20Innovation%20Lab.%20Me%20interesa%20cotizar%20un%20servicio%20de%20fotograf%C3%ADa%20o%20video%20con%20el%20estudio%20audiovisual." aria-label="Consultar al estudio audiovisual por WhatsApp">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
           </article>
-          <article data-reveal>
-            <h3>Conferencias y asesoría</h3>
-            <p>Comunicación, liderazgo y desarrollo empresarial.</p>
-            <a class="solution-link" href="https://wa.me/51989792886?text=Hola%2C%20vengo%20de%20Comuna%20Innovation%20Lab.%20Quisiera%20informaci%C3%B3n%20sobre%20conferencias%20o%20asesor%C3%ADa%20empresarial." aria-label="Consultar sobre conferencias y asesoría por WhatsApp">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
+          <article class="solution-card solution-service consulting" data-reveal>
+            <h3>Consultoría y conferencias</h3>
+            <p>Asesoría empresarial y charlas sobre comunicación y liderazgo.</p>
+            <a class="solution-link" href="https://wa.me/51989792886?text=Hola%2C%20vengo%20de%20Comuna%20Innovation%20Lab.%20Quisiera%20informaci%C3%B3n%20sobre%20conferencias%20o%20asesor%C3%ADa%20empresarial." aria-label="Consultar sobre consultoría y conferencias por WhatsApp">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="shell section-pad leadership" id="direccion" aria-labelledby="ceo-name">
+      <div class="leadership-layout" data-reveal>
+        <div class="leadership-mark" aria-hidden="true">DB</div>
+        <div class="leadership-copy">
+          <p>CEO de Comuna Innovation Lab</p>
+          <h2 id="ceo-name">Damon Barrenechea</h2>
+          <p>Al frente de un espacio que reúne formación, comunidad y soluciones para quienes quieren desarrollar sus ideas y proyectos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="community" id="comunidad" aria-labelledby="community-title">
+      <div class="shell section-pad community-inner" data-reveal>
+        <h2 id="community-title">Únete a la comunidad de Comuna.</h2>
+        <p>Conecta con otras personas, comparte lo que estás construyendo y descubre nuevas oportunidades en WhatsApp.</p>
+        <button class="button community-button" type="button" disabled aria-describedby="community-status">Unirme por WhatsApp <span aria-hidden="true">↗</span></button>
+        <small id="community-status">Enlace de invitación próximamente.</small>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <a class="brand" href="#inicio" aria-label="Comuna Innovation Lab, volver al inicio"><span class="brand-mark" aria-hidden="true"></span><span>comuna<small>INNOVATION LAB</small></span></a>
-      <a class="button button-small" href="#actividades">Conoce el taller <span aria-hidden="true">↑</span></a>
+      <a class="footer-brand" href="#inicio" aria-label="Comuna Innovation Lab, volver al inicio"><span class="brand-mark" aria-hidden="true"></span> Comuna Innovation Lab</a>
+      <a class="footer-link" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 </body>

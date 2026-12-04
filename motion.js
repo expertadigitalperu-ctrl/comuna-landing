@@ -1,34 +1,30 @@
-const header = document.querySelector('.site-header');
-const visual = document.querySelector('.hero-visual');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const compactScreen = window.matchMedia('(max-width: 635px)');
-let frame = 0;
+const topicBand = document.querySelector('.topic-band');
+const topicTrack = document.querySelector('.topic-track');
+const topicList = document.querySelector('.topic-list');
+const topicToggle = document.querySelector('.topic-toggle');
+const topicIcon = topicToggle.querySelector('span');
+const topicCopy = topicList.cloneNode(true);
+topicCopy.setAttribute('aria-hidden', 'true');
+topicCopy.removeAttribute('aria-label');
+topicCopy.hidden = true;
+topicTrack.append(topicCopy);
 
-function updateHeaderHeight() {
-  document.documentElement.style.setProperty('--header-height', `${header.getBoundingClientRect().height}px`);
+function updateTopicMotion() {
+  const enabled = !reducedMotion.matches;
+  topicBand.classList.toggle('is-animated', enabled);
+  topicCopy.hidden = !enabled;
+  topicToggle.hidden = !enabled;
 }
 
-updateHeaderHeight();
-if ('ResizeObserver' in window) new ResizeObserver(updateHeaderHeight).observe(header);
+topicToggle.addEventListener('click', () => {
+  const paused = topicBand.classList.toggle('is-paused');
+  topicToggle.setAttribute('aria-label', paused ? 'Reanudar el movimiento de los temas' : 'Pausar el movimiento de los temas');
+  topicIcon.textContent = paused ? '▶' : 'Ⅱ';
+});
 
-function updateScroll() {
-  frame = 0;
-  header.classList.toggle('is-scrolled', window.scrollY > 16);
-
-  const progress = Math.min(1, Math.max(0, window.scrollY / 520));
-  const intensity = reducedMotion.matches ? 0 : compactScreen.matches ? .4 : 1;
-  visual.style.setProperty('--photo-shift', `${progress * intensity * 10}px`);
-}
-
-function scheduleScrollUpdate() {
-  if (!frame) frame = window.requestAnimationFrame(updateScroll);
-}
-
-window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
-window.addEventListener('pageshow', scheduleScrollUpdate);
-reducedMotion.addEventListener('change', scheduleScrollUpdate);
-compactScreen.addEventListener('change', scheduleScrollUpdate);
-updateScroll();
+reducedMotion.addEventListener('change', updateTopicMotion);
+updateTopicMotion();
 
 if ('IntersectionObserver' in window) {
   const entrance = new IntersectionObserver((entries, observer) => {
