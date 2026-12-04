@@ -78,6 +78,10 @@ section[id], .expertise[id] { scroll-margin-top: 20px; }
 .benefits { background: radial-gradient(ellipse at 100% 0, #e2d2ff, transparent 63%), #ede9f8; }
 .section-heading { margin-bottom: clamp(25px, 4.8vw, 52px); align-items: end; }
 .section-heading p { max-width: 36ch; color: var(--muted); }
+.benefits-heading { align-items: center; }
+.benefits-heading p { margin-top: 18px; }
+.benefits-photo { overflow: hidden; border-radius: 14px; background: #201831; }
+.benefits-photo img { display: block; width: 100%; height: auto; }
 .benefit-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); border-top: 1px solid #b9aeca; border-left: 1px solid #b9aeca; }
 .benefit-grid div { min-height: 139px; padding: clamp(16px, 2.6vw, 27px); border: solid #b9aeca; border-width: 0 1px 1px 0; background: #ffffff39; }
 .benefit-grid dt { line-height: 1.08; font-size: clamp(1.14rem, 2vw, 1.55rem); letter-spacing: -.045em; }
@@ -107,7 +111,9 @@ section[id], .expertise[id] { scroll-margin-top: 20px; }
 .solution-link:hover { text-decoration-color: currentColor; }
 
 .leadership-layout { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: clamp(25px, 7vw, 100px); }
-.leadership-mark { display: grid; place-items: center; min-height: clamp(190px, 30vw, 320px); border-radius: 14px; background: radial-gradient(ellipse at 75% 20%, #5b2d87, transparent 66%), #181534; color: #e1cdff; font: 700 clamp(5.2rem, 15vw, 12rem)/1 var(--display); letter-spacing: -.085em; }
+.leadership-photo { position: relative; isolation: isolate; width: min(100%, 368px); }
+.leadership-photo::before { content: ''; position: absolute; z-index: -1; inset: 28% -7px -8px 19%; border-radius: 16px; background: var(--brand-gradient); }
+.leadership-photo img { display: block; width: 100%; height: auto; border-radius: 13px; background: #181534; }
 .leadership-copy p:first-child { margin-bottom: 14px; color: #5c3198; font-weight: 700; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
 .leadership-copy p:last-child { max-width: 38ch; margin-top: 18px; color: var(--muted); font-size: 1.08rem; }
 .community { background: radial-gradient(ellipse at 50% 110%, #532682, transparent 68%), #1c1234; color: var(--paper); border-top: 3px solid transparent; border-image: var(--brand-gradient) 1; }
@@ -152,7 +158,7 @@ section[id], .expertise[id] { scroll-margin-top: 20px; }
   .about-photo img { height: clamp(244px, 77vw, 340px); }
   .expertise-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .work-preview img { height: clamp(170px, 52vw, 245px); }
-  .leadership-mark { min-height: 180px; }
+  .leadership-photo { width: min(100%, 320px); }
 }
 
 @media (max-width: 360px) {
